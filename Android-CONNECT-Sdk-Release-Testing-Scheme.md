@@ -3,11 +3,9 @@ Overview of the testing scheme used before making a new release of the Android C
 ## Devices
 1. Moto G 3rd Gen @ Android version 6.0.1
 1. Lenovo A316i @ Android 4.2.2
-1. Samsung SM-J700F (Android 6.0.1, API 23)
 
 ## Sim cards
-1. Norwegian one, from Dipper
-1. X with HE enabled
+1. Norwegian one, from Dipper (with HE enabled)
 
 ## Tests
 1. Sign in with HE -> signed in
