@@ -3,9 +3,10 @@ Overview of the testing scheme used before making a new release of the Android C
 ## Devices
 1. Moto G 3rd Gen @ Android version 6.0.1
 1. Lenovo A316i @ Android 4.2.2
+1. Samsung S7 @ Android 7.0
 
 ## Sim cards
-1. Norwegian one, from Dipper (with HE enabled)
+1. Norwegian one, from Telenor (HE enabled
 
 ## Tests
 1. Sign in with HE -> signed in
@@ -18,3 +19,5 @@ Overview of the testing scheme used before making a new release of the Android C
 1. Sign out then restart app -> still signed out
 1. Aborting sign in mid process, then restarting and completing it -> signed in
 1. Switch back and forth between sms app to get code -> signed in
+1. Enable wiFi and mobile data, click the login button, make sure you are logged in without being prompted for the MSISDN (forced header enrichment works).
+1. Mobile Connect button in the MC example app logs in the user
