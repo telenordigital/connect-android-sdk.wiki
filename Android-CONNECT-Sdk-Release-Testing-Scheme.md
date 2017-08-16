@@ -19,5 +19,5 @@ Overview of the testing scheme used before making a new release of the Android C
 1. Sign out then restart app -> still signed out
 1. Aborting sign in mid process, then restarting and completing it -> signed in
 1. Switch back and forth between sms app to get code -> signed in
-1. Enable wiFi and mobile data, click the login button, make sure you are logged in without being prompted for the MSISDN (forced header enrichment works).
+1. Enable wifi and mobile data, click the login button, make sure you are logged in without being prompted for the MSISDN (forced header enrichment works).
 1. Mobile Connect button in the MC example app logs in the user
